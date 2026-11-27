@@ -1,15 +1,4 @@
-Hi I'm Serhat :wave:
-
-I am an Civil engineer from Istanbul Technical University. I am interested in coding with Python, C, Java. Developing my skills to be full-stack software developer.
-
-:mailbox: Reach me out!
-
-[![Linkedin Badge](https://img.shields.io/badge/-serhat-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serhat-uluc/)  [![Mail Badge](https://img.shields.io/badge/-serhatuluccc@gmail.com-c0392b?style=flat&labelColor=c0392b&logo=gmail&logoColor=white)](mailto:serhatuluccc@gmail.com)
-
-- 🔭 I’m currently participant of Kodluyoruz Bootcamp. 
-- :computer: Most used line of code `git commit -m "Initial Commit"`
-- 🤔 I’ll be soon focused on Web Development technologies.
-- 📫 How to reach me: serhatuluccc@gmail.com.
+HI build payment systems that move money reliably. For the past four years at PayCore I've worked across the full card payment stack, covering acquiring, issuing, clearing, and settlement, on a platform handling real production traffic: debugging ISO 8583 messages field by field, implementing 3D Secure and EMV tokenization for Apple Pay, Google Pay, and MDES, managing HSM based key hierarchies, and integrating directly with banks and card schemes. My stack is Java with Spring Boot and C# with .NET, backed by PostgreSQL, RabbitMQ, and Redis, with Angular on the frontend, and I use AI assisted development daily as a real multiplier on how fast I ship and debug. 
 
 
 #### Top Technologies
